@@ -1,5 +1,6 @@
 - Download http://activemq.apache.org/activemq-5152-release.html
 - Start ActiveMQ - `./activemq start`
+- Stop ActiveMQ - `./activemq stop`
 - try to open ActiveMQ console using the link “http://localhost:8161/admin/” with ‘admin’/’admin’ as username and password.
 - Create a queue by the name `testQueue`.
 - 
